@@ -1,5 +1,6 @@
 .venv/
 __pycache__/
+nltk_data/
 *.pyc
 chunk_embeddings.npy
 chroma_db/
